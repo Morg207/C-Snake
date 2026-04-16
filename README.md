@@ -50,7 +50,7 @@ make
 5. Run the game:
 
 ```
-./snake.exe
+./main.exe
 ```
 
 ---
