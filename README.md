@@ -7,8 +7,7 @@ A simple snake game written in C using SDL3, with sound effects and basic graphi
 * Classic snake gameplay
 * Sound effects
 * Text rendering using SDL3_ttf
-* Image loading using SDL3_image
-
+  
 ---
 
 ## Build Environment (Windows)
